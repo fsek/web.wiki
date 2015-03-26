@@ -14,7 +14,7 @@ What does this do? It tries to create a profile, silently ignoring any validatio
 
 I cannot understand why the framework designer made this the default behaviour but there we are.
 
-Instead, make it a habit to use the save!, create!, update!, destroy! methods and explicitly catch the exception if that is what you want to do. The exception you want is usually ```ActiveRecord::RecordInvalid```.
+Instead, make it a habit to always use the save!, create!, update!, destroy! methods and explicitly catch the exception if that is what you want to do. The exception you want is usually ```ActiveRecord::RecordInvalid```.
 
 Or just let the exception pass to the controller where ApplicationController will do the right thing automatically for you (mostly, sort of... but you can help improve it!)
 
