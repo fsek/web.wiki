@@ -1,6 +1,6 @@
 Always use the bang methods on AR objects unless you have a reason not to. Even then, use the bang methods.
 
-I found this code in master: (Edit: Now fixed code /davidwessman)
+I found this code in master (since fixed):
 
 ```
 after_create :create_profile_for_user
@@ -14,8 +14,7 @@ What does this do? It tries to create a profile, silently ignoring any validatio
 
 Instead, make it a habit to use the save!, create!, update!, destroy! methods and explicitly catch the exception if that is what you want to do. The exception you want is usually ```ActiveRecord::RecordInvalid```.
 
-Or just let the exception pass to the controller where ApplicationController will do the right thing automatically for you (as of branch cancan https://github.com/fsek/web/blob/cancan/app/controllers/application_controller.rb#L14)
+Or just let the exception pass to the controller where ApplicationController will do the right thing automatically for you (mostly, sort of... but you can help improve it!)
 
 Have a nice day
-/Your friendy best-practices PSA guy 
 (Written by @jforberg #93 https://github.com/fsek/web/issues/93)
