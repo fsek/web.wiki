@@ -1,1 +1,0 @@
-Är det värt att skapa en wiki? ;) 
