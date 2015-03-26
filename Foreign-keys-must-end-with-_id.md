@@ -37,7 +37,7 @@ class Council
 council.president
 ```
 
-This is one of many cases where it's just not worth it to fight against the framework. 
+There is also a second reason which is **because rails**. This is one of many cases where the framework has a strong opinion and it's just not worth it to fight against it.
 
 Therefore, we should move all our foreign key so that they are named assoc_id where assoc is the name of the association.
 (Written by @jforberg, #119 https://github.com/fsek/web/issues/119)
