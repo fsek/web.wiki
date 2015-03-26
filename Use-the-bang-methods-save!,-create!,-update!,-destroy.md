@@ -2,11 +2,14 @@ Always use the bang methods on AR objects unless you have a reason not to. Even 
 
 I found this code in master:
 
+```
 after_create :create_profile_for_user
 
 def create_profile_for_user
   Profile.create(user: self)
 end
+```
+
 What does this do? It tries to create a profile, silently ignoring any validation errors and then throws away the reference to the only object that has information about the error. Not what you want.
 
 Instead, make it a habit to use the save!, create!, update!, destroy! methods and explicitly catch the exception if that is what you want to do. The exception you want is usually ActiveRecord::RecordInvalid.
