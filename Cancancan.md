@@ -1,11 +1,11 @@
-#Receiving ```ForbiddenAttributesError```
+###Receiving ```ForbiddenAttributesError```
 Check to see the name of your strong-parameters method.
 
 Ref:
 https://github.com/CanCanCommunity/cancancan/wiki/Strong-Parameters#by-model-name
 
 
-#Receiving ```RecordNotFound```
+###Receiving ```RecordNotFound```
 Not finding the record - are you using a special action for finding objecs, for example ```find_by_url```?
 See this:
 https://github.com/ryanb/cancan/wiki/Authorizing-controller-actions#custom-find
