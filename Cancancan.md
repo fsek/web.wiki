@@ -1,4 +1,4 @@
-###[Receiving ```ForbiddenAttributesError```](test)
+###Receiving ```ForbiddenAttributesError```
 Check to see the name of your strong-parameters method.
 
 Ref:
