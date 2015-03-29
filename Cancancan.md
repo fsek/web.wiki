@@ -16,3 +16,7 @@ https://github.com/ryanb/cancan/wiki/Authorizing-controller-actions#custom-find
 
 Ref:
 https://github.com/ryanb/cancan/wiki/Defining-Abilities#hash-of-conditions
+
+###Define Ability with block
+>Lätt i cancan. Bara skicka en stänging (block) till can och returnera bool.§
+```can :modify, Council { |c| user.should_be_able? }```
