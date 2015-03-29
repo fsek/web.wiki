@@ -17,22 +17,22 @@ You can use CSS ids as identifiers (usually the best), names or link texts. Abov
 
 See `spec/features/home_spec.rb` for the basic skeleton. It visits the home page and verifies F-sektionen is written on it.
 
-##Cheat sheet##
+##Cheat sheet
 
 **Copied from https://gist.github.com/zhengjia/428105, thanks!**
 
-#Navigating#
+###Navigating
     visit('/projects')
     visit(post_comments_path(post))
 
-=Clicking links and buttons=
+###Clicking links and buttons
     click_link('id-of-link')
     click_link('Link Text')
     click_button('Save')
     click('Link Text') # Click either a link or a button
     click('Button Value')
 
-=Interacting with forms=
+###Interacting with forms
     fill_in('First Name', :with => 'John')
     fill_in('Password', :with => 'Seekrit')
     fill_in('Description', :with => 'Really Long Text…')
@@ -42,7 +42,7 @@ See `spec/features/home_spec.rb` for the basic skeleton. It visits the home page
     attach_file('Image', '/path/to/image.jpg')
     select('Option', :from => 'Select Box')
 
-=scoping=
+###scoping
     within("//li[@id='employee']") do
       fill_in 'Name', :with => 'Jimmy'
     end
@@ -56,7 +56,7 @@ See `spec/features/home_spec.rb` for the basic skeleton. It visits the home page
       fill_in 'Name', :with => 'Jimmy'
     end
 
-=Querying=
+###Querying
     page.has_xpath?('//table/tr')
     page.has_css?('table tr.foo')
     page.has_content?('foo')
@@ -71,20 +71,22 @@ See `spec/features/home_spec.rb` for the basic skeleton. It visits the home page
     locate("//*[@id='overlay'").find("//h1").click
     all('a').each { |a| a[:href] }
 
-=Scripting=
+###Scripting
     result = page.evaluate_script('4 + 4');
 
-=Debugging=
+###Debugging
     save_and_open_page
 
-=Asynchronous JavaScript=
+###Asynchronous JavaScript
+**NOTE: Our tests does currently not support JS. Contact @henrikssn if this is an issue.**
+
     click_link('foo')
     click_link('bar')
     page.should have_content('baz')
     page.should_not have_xpath('//a')
     page.should have_no_xpath('//a')
 
-=XPath and CSS=
+###XPath and CSS
     within(:css, 'ul li') { ... }
     find(:css, 'ul li').text
     locate(:css, 'input#name').value
