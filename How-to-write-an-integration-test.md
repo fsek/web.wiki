@@ -6,8 +6,8 @@ A short example of how to sign in to the app:
 
 ```
 visit '/logga_in'
-fill_in 'user#user_username', with: 'MyUsername'
-fill_in 'user#user_password', with: 'MyPassword'
+fill_in 'user_username', with: 'MyUsername'
+fill_in 'user_password', with: 'MyPassword'
 click_button 'Logga in'
 page.should have_css('div.alert.alert-info') # Verify we get an alert
 find('div.alert.alert-info').text.should eq(' Loggade in. ') # Verify that the alert states we are signed in
