@@ -1,4 +1,4 @@
-In ruby, unfortunately all collection types are mutable, i.e. arrays, hashes, strings, sets. So for some operations on these types we have bang versions which work by clobbering the object they are working on, sometimes giving a minor speed gain.
+In ruby, unfortunately all collection types are mutable, i.e. arrays, hashes, strings, sets. So for some operations on these types we have bang versions which work by clobbering the object they are working on, sometimes using a little less memory or even going a bit faster.
 
 E.g. ``array.select!{ ... }`` would be the same thing as ``array = array.select{ ... }``. The first version has the same time complexity as the first but may use slightly less memory. Usually this is totally insignificant.
 
