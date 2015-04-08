@@ -11,5 +11,5 @@ Båda körs via nginx/passenger som `deploy`. Config filen ligger under `/opt/ng
 
 ## Rails console
 Logga in som deploy user: `sudo su deploy`
-* Production: `cd /home/deploy/dev/current && rbenv exec bundle exec rails c development`
-* Dev: `cd /home/deploy/production/current && rbenv exec bundle exec rails c production`
+* Production: `cd ~/dev/current && rbenv exec bundle exec rails c development`
+* Dev: `cd ~/production/current && rbenv exec bundle exec rails c production`
