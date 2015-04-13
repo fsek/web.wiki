@@ -4,4 +4,4 @@ E.g. ``array.select!{ ... }`` would be the same thing as ``array = array.select{
 
 These methods can cause silly bugs if someone else also has a reference to the object who doesn't expect it to change. Also, since constants are not actually constant in ruby, it's easy to clobber constants by mistake, which will leave you very confused.
 
-In general, avoid the bang methods and instead explicitly assign the string if that's what you want. Unless you are sure you need the performance hack.
+In general, avoid the bang methods and instead explicitly assign the object if that's what you want. Unless you are sure you need the performance hack. Hint: you don't.
