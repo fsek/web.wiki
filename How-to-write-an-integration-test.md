@@ -13,6 +13,14 @@ page.should have_css('div.alert.alert-info') # Verify we get an alert
 find('div.alert.alert-info').text.should eq(' Loggade in. ') # Verify that the alert states we are signed in
 ```
 
+To avoid redoing the sign in all the time, you can use this:
+```
+let(:login) { LoginPage.new }
+let(:user ) { create(:user) }
+
+login.visit_page.login(user, "password")
+```
+
 You can use CSS ids as identifiers (usually the best), names or link texts. Above I used CSS id for the input fields and the name for the submit button.
 
 See `spec/features/home_spec.rb` for the basic skeleton. It visits the home page and verifies F-sektionen is written on it.
