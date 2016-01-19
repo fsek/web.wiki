@@ -39,6 +39,19 @@ To handle different gems you use [Bundler](https://github.com/bundler/bundler).
 ```bash
 gem install bundler
 ```
+
+## Database
+In order to run the application locally we need a database. On the production server we use [`MySQL`](https://www.mysql.com) and it is a good practice to keep your development environment as similar to the production environment as possible.
+
+This can be installed with a favored package manager (OS X: Homebrew).
+The default user is username `root` and no password (It might be a good idea to create a different user).
+
+If your using the standard user you can add this
+ 
+[database.yml](https://gist.github.com/davidwessman/2d29a739d9e075826bd4) 
+
+configuration file to your `app/config` folder inside a Rails application.
+
 ## Rails
 With **Ruby** and **Rbenv** installed there is no need to install Rails globally, now it is time to move to a project.
 
