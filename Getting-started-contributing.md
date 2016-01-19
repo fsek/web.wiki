@@ -19,7 +19,7 @@ Recommending to use [Cloud9](https://c9.io), which is connected to GitHub and th
 ### Ruby
 You need to install **Ruby**, this is the main programming language we are using.
 
-In order to try different versions it is recommended to use: [Rbenv](https://github.com/rbenv/rbenv)
+Setting up your ruby environment can be a bit difficult. The important thing is to never use any ruby or rubygems (ruby libraries) which come from your distribution (i.e. aptitude, pacman etc.) It only leads to trouble and tears. Instead you should install rbenv which will help you manage your installed ruby versions and respective rubygems [Rbenv](https://github.com/rbenv/rbenv)
 
 **OS X**: Recommended to install with [Homebrew](https://github.com/rbenv/rbenv#homebrew-on-mac-os-x).
 
