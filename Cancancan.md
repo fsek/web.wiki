@@ -19,6 +19,8 @@ https://github.com/ryanb/cancan/wiki/Authorizing-controller-actions#custom-find
 ###Define Ability with hash of conditions
 ```can :manage, Candidate, user_id: user.id```
 
+Note: When provided with a condition, Cancan needs to load the record to determine access. Be careful when checking properties on a joined record (e.g. user has many posts) since you can easily run into the n+1 problem. http://guides.rubyonrails.org/active_record_querying.html#eager-loading-associations
+
 Ref:
 https://github.com/ryanb/cancan/wiki/Defining-Abilities#hash-of-conditions
 
