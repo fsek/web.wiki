@@ -23,14 +23,14 @@ Setting up your ruby environment can be a bit difficult. The important thing is 
 
 **OS X**: Recommended to install with [Homebrew](https://github.com/rbenv/rbenv#homebrew-on-mac-os-x).
 
-At *2016-01-02* the version used is `2.2.3`.
+At *2017-06-21* the version used is `2.3.0`.
 
 When **Rbenv** is installed, make sure to install [rbenv_version](https://github.com/rbenv/ruby-build).
 
 When it is setup you can
 ```bash
 rbenv install -l # lists all available versions
-rbenv install 2.2.3
+rbenv install 2.3.0
 ```
 
 **Ruby** will become your friend in time. 
