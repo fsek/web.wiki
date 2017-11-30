@@ -1,6 +1,2 @@
-* [Installing the prerequisites](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running#installing-the-prerequisites)
-* * [Installing Ruby](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running#installing-ruby)
-* * [Installing Postgres](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running#installing-postgres)
-* * [Installing Redis](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running#installning-redis)
-* [Installing this environment](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running#installning-this-environment)
-* [Running the server](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running#running-the-server)
+* [Installing the prerequisites](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running)
+* [Learning Resources](https://github.com/fsek/web/wiki/Learning-Resources)
