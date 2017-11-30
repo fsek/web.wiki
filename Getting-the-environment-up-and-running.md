@@ -6,7 +6,7 @@ We highly recommend using a distribution of Linux when working with the website.
 
 The environment requires **Ruby 2.3.0**, a recent version of **Postgres** and **Redis**.
 
-### Installning Ruby
+### Installing Ruby
 When installing Ruby it's easiest to first install **rbenv**:
 ```
 cd
