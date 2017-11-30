@@ -1,4 +1,6 @@
-We highly recommend using a distribution of Linux when working with the website. This way installation is (somewhat) easy and all the gem versions match the overall development environment of the website. If you have a computer running windows it's either recommended to dual boot or run Linux on a virtual machine like VirtualBox.
+We highly recommend using a distribution of Linux or at least a UNIX-based system when working with the website. This way installation is (somewhat) easy and all the gem versions match the overall development environment of the website. If you have a computer running windows it's either recommended to dual boot or run Linux on a virtual machine like VirtualBox.
+
+## Installation on OSX is easiest done with Homebrew.
 
 **These instructions assume you're running Linux and that you have Git installed.**
 
