@@ -1,3 +1,6 @@
-Welcome to the web wiki!
+Our system uses these three major components:
+* Ruby
+* Rails
+* Redis
 
-See [Getting Started](https://github.com/fsek/web/wiki/Getting-started-contributing)
+Installing these on Linux is described [here](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running-on-Linux) and [here](https://github.com/fsek/web/wiki/Getting-started-on-other-OS-than-Linux).
