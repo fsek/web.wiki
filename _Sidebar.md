@@ -1,5 +1,5 @@
 # Quick Links
 * [Installation On Linux](https://github.com/fsek/web/wiki/Getting-started-on-linux)
 * [Installation On Other OS](https://github.com/fsek/web/wiki/Getting-started-on-other-OS-than-Linux)
-* [Useful Things](https://github.com/fsek/web/wiki/Useful-things-to-know-before-using-the-system)
+* [Getting Coding](https://github.com/fsek/web/wiki/Useful-things-to-know-before-using-the-system)
 * [Git Workflow](https://github.com/fsek/web/wiki/Git-Workflow)
