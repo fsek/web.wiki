@@ -23,12 +23,12 @@ Every language uses frameworks to ease the development process. Our HTML-files a
 * CSS
   * [Tutorials](https://developer.mozilla.org/en-US/docs/Learn/CSS)
   * [Code Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
-  * SCSS
+  * [SCSS](http://sass-lang.com)
     * [Getting Started](http://sass-lang.com/guide)
     * [Code Reference](http://sass-lang.com/documentation/file.SASS_REFERENCE.html)
 * Javascript
   * [Getting Started](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
   * [Code Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
-  * jQuery
+  * [jQuery](https://jquery.com/)
     * [Getting Started](https://www.codecademy.com/en/tracks/jquery)
     * [Code Reference](https://api.jquery.com/)
