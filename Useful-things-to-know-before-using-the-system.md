@@ -4,12 +4,12 @@ The website is programmed with a number of different languages with different fu
 When programming the server-side you will mostly use Ruby with the Rails ecosystem. It is therefore recommended to learn a bit of Ruby before attempting backend project. You will also have to get used to the Rails ecosystem. 
 
 ### Recommended learning resources and code reference
-* Ruby
+* [Ruby](https://www.ruby-lang.org/en/)
   * [Getting Started](https://www.codecademy.com/learn/learn-ruby)
-  * [Guides and Documentation](https://www.ruby-lang.org/en/documentation/)
-* Rails
+  * [Code Reference](http://ruby-doc.org/core-2.4.2/)
+* [Rails](http://rubyonrails.org/)
   * [Getting Started](https://www.codecademy.com/learn/learn-rails)
-  * [Guides and Documentation](http://guides.rubyonrails.org/)
+  * [Code Reference](http://api.rubyonrails.org/)
 
 ## Client-side
 The client-side is mainly about user interaction. The languages you will use client-side are HTML, CSS and Javascript. HTML is usually not called a programming language but rather a markup language. It is used when structuring the visible content on the website. To style the content we use CSS and to add interactivity like drop-down menus we use Javascript.
