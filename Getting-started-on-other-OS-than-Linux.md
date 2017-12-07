@@ -1,4 +1,4 @@
-We recommend using Linux and heading to [Getting started on Linux](https://Getting-started-on-linux) to get your setup up and running.
+We recommend using Linux and heading to [Getting started on Linux](https://github.com/fsek/web/wiki/Getting-started-on-linux) to get your setup up and running.
 
 ## Windows
 We highly recommend avoiding Windows as we have tried using it without any success at all, don't do it.
