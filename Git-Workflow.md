@@ -19,10 +19,14 @@ Downloads the latest version from GitHub. If no changes were downloaded go to st
 ### 8. Combine the changes to master with yours: git rebase master
 Before adding the changes to the live website it's important to combine them with other changes. Doing this ensures no complication arises when later adding your changes. You will most likely get an "error" message saying your changes could not automatically be merged. If that is not the case then go to step 11.
 ### 9. Solve conflicts by doing any of the steps below
-* Edit each conflicting file and choose the changes you want
-### 10. Lös konflikter genom att gå igenom manuellt eller kör kommandot: git checkout XXX – [filnamn]
-### XXX = ours för att ta filen från den andra branchen
-### XXX = theirs för att ha kvar filen
-### 11. Fortsätt med sammanfogningen (om det inte går fortsätt med steg 10): git rebase --continue
-### 12. Skicka filer till branchen på remote: git push (-fu om det inte fungerar)
-### 13. Gå in på github och skapa en pull request där du beskriver vad du gjort och gör eventuella ändringar som bottar och personer föreslår.
+* Edit each conflicting file and choose the changes you want to keep
+* You can choose an entire file from either master or your branch by running: git checkout [OURS/THEIRS] - [FILE NAME]
+  * Note: THIS IS HIGHLY UNINTUITIVE
+  * OURS: This will use the file from master
+  * THEIRS: This will keep the file from your branch
+  * Yes this is unintuitive but ours and theirs are from the master branch point of view.
+### 10. When you feel that you have solved all conflicts run (if this fails, keep fixing conflicts with step 9): git rebase --continue
+### 11. Push changes to GitHub: git push (-fu)
+If you get an error about being behind the remote branch and still know you want to push run the command with the flag **-fu**.
+### 12. Head over to GitHub and change to your branch. Create a pull request and describe your changes to potential reviewers. Make changes after suggestions from collaborators and bots.
+### 13. When you and your collaborators feel satisfied with the changes rebase them into master.
