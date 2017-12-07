@@ -21,7 +21,7 @@ Before adding the changes to the live website it's important to combine them wit
 ### 9. Solve conflicts by doing any of the steps below
 * Edit each conflicting file and choose the changes you want to keep
 * You can choose an entire file from either master or your branch by running: git checkout [OURS/THEIRS] - [FILE NAME]
-  * Note: THIS IS HIGHLY UNINTUITIVE
+  * Note: **THIS IS HIGHLY UNINTUITIVE**
   * OURS: This will use the file from master
   * THEIRS: This will keep the file from your branch
   * Yes this is unintuitive but ours and theirs are from the master branch point of view.
