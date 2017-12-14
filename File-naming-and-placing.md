@@ -4,7 +4,7 @@ Hopefully, you have learned a bit about Rails and how things work together. If n
 Rails take care of a lot of things for you. But to help Rails you need to work in a specific way. Rails look for certain things while compiling all the files you've written. To help Rails you need to place your files in specific folders and name them in specific ways. If everything is done correctly Rails will also compile your files correctly.
 
 ## File Placement
-All files are placed in subfolders located in *app*.
+All files are placed in subfolders located in *app*. Generally, images and other assets are placed in the *assets* folder.
 ### Rails
 * Models
   * Models are placed in the *models* folder.
