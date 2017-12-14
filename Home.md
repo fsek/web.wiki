@@ -1,4 +1,4 @@
-We recommend using Linux when developing but other UNIX systems usually work. We do not recommend using Windows.
+We recommend using Linux when developing but other UNIX systems usually work. You can **not** use Windows!
 
 Our system uses these three major components:
 * Ruby
