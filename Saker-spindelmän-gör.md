@@ -61,8 +61,11 @@ till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via
 
 # Gå på möte
 **Steg 1**: Lägg in i din kalender vilka dagar som det är spindelmöte. Du kan också följa _spindelkalendern_.
+
 **Steg 2**: Kom till spindelmötet. Var inte sen!
+
 Steg 3: Ät fika. Mums!
+
 Steg 4: Gör spindelarbete.
 
 ### Klar!
