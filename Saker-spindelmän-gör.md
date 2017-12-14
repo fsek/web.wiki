@@ -47,3 +47,22 @@ till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via
 ![Steg 2](https://i.imgur.com/isIik3z.png)
 
 ### Klar!
+
+# Svara på mail
+**Steg 1**: Läs mailet.
+
+**Steg 2**: Tänk ut ett bra svar på mailet som är hjälpsamt. 
+
+**Steg 3**: Skriv detta bra-iga svar och tänk på att **vidarebefodra svaret till alla spindelmän**!
+
+**Steg 4**: Du har nu +1000 poäng i Jakobs bok.
+
+### Klar!
+
+# Gå på möte
+**Steg 1**: Lägg in i din kalender vilka dagar som det är spindelmöte. Du kan också följa _spindelkalendern_.
+**Steg 2**: Kom till spindelmötet. Var inte sen!
+Steg 3: Ät fika. Mums!
+Steg 4: Gör spindelarbete.
+
+### Klar!
