@@ -39,3 +39,11 @@ till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via
 ### Klar!
 
 # Skapa snabblänk
+
+**Steg 1**: Gå in på ''Administrera''-menyn och välj ''Snabblänkar''.
+![Steg 1](https://i.imgur.com/zM06gLN.png)
+
+**Steg 2**: Skriv in namn på snabblänken i vänster fält och vart snabblänken ska leda i höger fält. Alltså, snabblänken kommer se ut `fsektionen.se/google` och när man klickar på denna så kommer man till `www.google.com`
+![Steg 2](https://i.imgur.com/isIik3z.png)
+
+### Klar!
