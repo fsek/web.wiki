@@ -1,2 +1,2 @@
 Special thanks to:
-Olof Englund, Fredrik Lastow and Jessica Lastow
+Jakob Navrozidis, Olof Englund, Fredrik Lastow and Jessica Lastow
