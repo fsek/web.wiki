@@ -1,4 +1,12 @@
-# Godkänna användare
+## Innehållsförteckning
+1. Godkänna användare
+2. Skapa mailalias
+3. Ändra mailadresser kopplade till  mailalias
+4. Skapa snabblänk
+5. Svara på mail
+6. Gå på möte
+
+# 1. Godkänna användare
 Då medlemmar hör av sig till spindelmännen om att de inte har 
 behörighet någonstans eller att de inte kan använda någon funktion
 på hemsidan är det troligtvis så att de inte är godkända användare.
@@ -11,7 +19,7 @@ Detta är enkelt löst.
 ![Steg 2](https://i.imgur.com/4OHmdpt.png)
 ### Klar!
 
-# Skapa mailalias
+# 2. Skapa mailalias
 Det är många medlemmar som vill ha egna coola mailalias för sitt
 engagemang på F-sektionen. Observera dock att detta endast är 
 ett alias och INTE en ny mailadress. Dessa mailalias bara vidarebefodrar
@@ -27,7 +35,7 @@ till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via
 
 ### Klar!
 
-# Ändra mailadresser kopplade till  mailalias
+# 3. Ändra mailadresser kopplade till  mailalias
 **Steg 1**: Gå in på ''Administrera''-menyn och välj ''Mailalias''.
 ![Steg 1](https://i.imgur.com/chvK0Pq.png)
 
@@ -38,7 +46,7 @@ till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via
 
 ### Klar!
 
-# Skapa snabblänk
+# 4. Skapa snabblänk
 
 **Steg 1**: Gå in på ''Administrera''-menyn och välj ''Snabblänkar''.
 ![Steg 1](https://i.imgur.com/zM06gLN.png)
@@ -48,7 +56,7 @@ till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via
 
 ### Klar!
 
-# Svara på mail
+# 5. Svara på mail
 **Steg 1**: Läs mailet.
 
 **Steg 2**: Tänk ut ett bra svar på mailet som är hjälpsamt. 
@@ -59,7 +67,7 @@ till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via
 
 ### Klar!
 
-# Gå på möte
+# 6. Gå på möte
 **Steg 1**: Lägg in i din kalender vilka dagar som det är spindelmöte. Du kan också följa _spindelkalendern_.
 
 **Steg 2**: Kom till spindelmötet. Var inte sen!
