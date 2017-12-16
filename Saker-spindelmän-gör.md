@@ -23,7 +23,7 @@ Detta är enkelt löst.
 Det är många medlemmar som vill ha egna coola mailalias för sitt
 engagemang på F-sektionen. Observera dock att detta endast är 
 ett alias och INTE en ny mailadress. Dessa mailalias bara vidarebefodrar
-till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via hemsidan. Vi kan skapa mailalias för blablabla@fsektionen.se eller blablabla@farad.nu
+till en existerande emailadress som medlemmen äger. Skapa mailalias gör du via hemsidan. Vi kan skapa mailalias för blablabla@fsektionen.se eller blablabla@farad.nu.
 
 **Steg 1**: Gå in på ''Administrera''-menyn och välj ''Mailalias''.
 ![Steg 1](https://i.imgur.com/chvK0Pq.png)
