@@ -6,7 +6,7 @@ These steps describe going from an idea, implementing it and then adding it to t
 
 ### 1. Create a new branch: git checkout -b new-branch
 This step ensures your changes won't interfere with the main branch of the website. When on your own branch you can change stuff without worrying about accidentally affecting the website.
-### 2. Perform some changes
+### 2. Make some changes
 ### 3. Prepare to upload changes: git add [FILENAME] [-FLAG]
 This command tells git that you are finished editing your files. The FLAG is optional and is useful if you want to add all changed files. If that is the case omit FILENAME and use **A** as flag.
 ### 4. Group changes and describe them: git commit [-m "message"]
