@@ -1,5 +1,5 @@
 ## Innehållsförteckning
-1. [Godkänna användare](#1)
+1. [Godkänna användare](https://github.com/fsek/web/wiki/Saker-spindelmän-gör#1-godk%C3%A4nna-anv%C3%A4ndare)
 2. Skapa mailalias
 3. Ändra mailadresser kopplade till  mailalias
 4. Skapa snabblänk
