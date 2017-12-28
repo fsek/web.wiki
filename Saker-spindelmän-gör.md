@@ -3,8 +3,8 @@
 2. [Skapa mailalias](https://github.com/fsek/web/wiki/Saker-spindelm%C3%A4n-g%C3%B6r#2-skapa-mailalias)
 3. [Ändra mailadresser kopplade till mailalias](https://github.com/fsek/web/wiki/Saker-spindelmän-gör#3-%C3%84ndra-mailadresser-kopplade-till--mailalias)
 4. [Skapa snabblänk](https://github.com/fsek/web/wiki/Saker-spindelm%C3%A4n-g%C3%B6r#4-skapa-snabbl%C3%A4nk)
-5. Svara på mail
-6. Gå på möte
+5. [Svara på mail](https://github.com/fsek/web/wiki/Saker-spindelm%C3%A4n-g%C3%B6r#5-svara-p%C3%A5-mail)
+6. [Gå på möte](https://github.com/fsek/web/wiki/Saker-spindelm%C3%A4n-g%C3%B6r#6-g%C3%A5-p%C3%A5-m%C3%B6te)
 
 # 1. Godkänna användare
 Då medlemmar hör av sig till spindelmännen om att de inte har 
