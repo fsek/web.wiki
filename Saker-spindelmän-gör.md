@@ -1,8 +1,8 @@
 ## Innehållsförteckning
 1. [Godkänna användare](https://github.com/fsek/web/wiki/Saker-spindelmän-gör#1-godk%C3%A4nna-anv%C3%A4ndare)
-2. Skapa mailalias
-3. Ändra mailadresser kopplade till  mailalias
-4. Skapa snabblänk
+2. [Skapa mailalias](https://github.com/fsek/web/wiki/Saker-spindelm%C3%A4n-g%C3%B6r#2-skapa-mailalias)
+3. [Ändra mailadresser kopplade till mailalias](https://github.com/fsek/web/wiki/Saker-spindelmän-gör#3-%C3%84ndra-mailadresser-kopplade-till--mailalias)
+4. [Skapa snabblänk](https://github.com/fsek/web/wiki/Saker-spindelm%C3%A4n-g%C3%B6r#4-skapa-snabbl%C3%A4nk)
 5. Svara på mail
 6. Gå på möte
 
