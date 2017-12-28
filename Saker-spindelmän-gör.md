@@ -1,5 +1,5 @@
 ## Innehållsförteckning
-1. Godkänna användare
+1. [Godkänna användare](#1)
 2. Skapa mailalias
 3. Ändra mailadresser kopplade till  mailalias
 4. Skapa snabblänk
