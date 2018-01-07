@@ -24,6 +24,8 @@ rbenv install 2.3.0
 rbenv global 2.3.0
 ```
 
+After this, you should restart your terminal emulator.
+
 ### Installing Postgres
 To install Postgres on Ubuntu, run these commands:
  ```
