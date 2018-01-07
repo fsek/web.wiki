@@ -83,7 +83,12 @@ cd web
 gem install bundle
 bundle install
 ```
-To run Rails and store data you need to configure the database connection. In the environment root folder there is a file called *.env-sample*. Copy this file and rename it to *.env*. Now enter the username and password you chose when creating a Postgres user. Enter the same username and password for both the test and dev environment. When running the commands to create the database and populate it Rails will generate a key named *SECRET_KEY_BASE*. Copy this key and paste it below *RECAPTCHA_SECRET_KEY* in *.env* with the following formatting:
+To run Rails and store data you need to configure the database connection. In the environment root folder there is a file called *.env-sample*. Copy this file and rename it to *.env*:
+```
+cp .env_sample .env
+```
+
+Now open the file in your favourite text editor and enter the username and password you chose when creating a Postgres user. Enter the same username and password for both the test and dev environment. When running the commands to create the database and populate it Rails will generate a key named *SECRET_KEY_BASE*. Copy this key and paste it below *RECAPTCHA_SECRET_KEY* in *.env* with the following formatting:
 ```
 SECRET_KEY_BASE=<generated key>
 ```
