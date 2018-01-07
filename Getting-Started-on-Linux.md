@@ -7,24 +7,22 @@ We highly recommend using a distribution of Linux or at least a UNIX-based syste
 The environment requires **Ruby 2.3.0**, a recent version of **Postgres** and **Redis**.
 
 ### Installing Ruby
-When installing Ruby it's easiest to first install **rbenv**:
+When installing Ruby it's easiest to first install **rbenv** and **ruby-build**. Start by checking that you have the required [dependencies for your system](https://github.com/rbenv/ruby-build/wiki).
+
+Then run
 ```
-cd
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 exec $SHELL
 ```
 and then install Ruby:
 ```
-git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
-echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
-exec $SHELL
-
 rbenv install 2.3.0
 rbenv global 2.3.0
 ```
-If these commands fail you might have to install some dependencies. You can find dependencies for your distro [here](https://github.com/rbenv/ruby-build/wiki).
 
 ### Installing Postgres
 To install Postgres on Ubuntu, run these commands:
