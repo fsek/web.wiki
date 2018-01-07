@@ -90,11 +90,14 @@ To run Rails and store data you need to configure the database connection. In th
 cp .env_sample .env
 ```
 
-Now open the file in your favourite text editor and enter the username and password you chose when creating a Postgres user. Enter the same username and password for both the test and dev environment. When running the commands to create the database and populate it Rails will generate a key named *SECRET_KEY_BASE*. Copy this key and paste it below *RECAPTCHA_SECRET_KEY* in *.env* with the following formatting:
+Now open the file in your favourite text editor and enter the username and password you chose when creating a Postgres user. Enter the same username and password for both the test and dev environment.
+
+Before you can continue, Rails wants you to generate a "Secret key base". Run
 ```
-SECRET_KEY_BASE=<generated key>
+echo "SECRET_KEY_BASE=$(rails secret)" >> .env
 ```
-Run this command to configure the database:
+
+You are now ready to configure the database. Run the following commands:
 ```
 rails db:create && rails db:seed && rails db:migrate && rails db:populate_test
 ```
