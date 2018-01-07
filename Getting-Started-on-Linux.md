@@ -79,6 +79,8 @@ To install the environment you should first clone the repo. Head to your preferr
 cd <preferred folder>
 git clone https://github.com/fsek/web.git
 cd web
+
+gem install bundle
 bundle install
 ```
 To run Rails and store data you need to configure the database connection. In the environment root folder there is a file called *.env-sample*. Copy this file and rename it to *.env*. Now enter the username and password you chose when creating a Postgres user. Enter the same username and password for both the test and dev environment. When running the commands to create the database and populate it Rails will generate a key named *SECRET_KEY_BASE*. Copy this key and paste it below *RECAPTCHA_SECRET_KEY* in *.env* with the following formatting:
