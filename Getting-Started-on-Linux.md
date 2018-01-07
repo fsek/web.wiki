@@ -27,7 +27,7 @@ rbenv global 2.3.0
 If these commands fail you might have to install some dependencies. You can find dependencies for your distro [here](https://github.com/rbenv/ruby-build/wiki).
 
 ### Installing Postgres
-To install Postgres run these commands:
+To install Postgres on Ubuntu, run these commands:
  ```
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
 wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -
@@ -35,6 +35,11 @@ sudo apt-get update
 sudo apt-get install postgresql-common
 sudo apt-get install postgresql-9.5 libpq-dev
 ```
+On most other distributions, it's enough to install the `postgresql` or `postgres` package. For example, on Arch:
+```
+sudo pacman -S postgresql
+```
+
 To use Postgres with Rails you need to create a user:
 ```
 sudo -u postgres createuser <username> -s
@@ -50,7 +55,11 @@ postgres=# \q
 ### Installing Redis
 Redis can usually be installed with your distribution´s package manager. It's often called either *redis-server* or just *redis*. On Ubuntu just run this command:
 ```
-apt-get install redis-server
+sudo apt-get install redis-server
+```
+On Arch, you just run
+```
+sudo pacman -S redis
 ```
 
 ## Installing this environment
