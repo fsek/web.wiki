@@ -1,4 +1,4 @@
-We highly recommend using a distribution of Linux or at least a UNIX-based system when working with the website. This way installation is (somewhat) easy and all the gem versions match the overall development environment of the website. If you have a computer running windows it's either recommended to dual boot or run Linux on a virtual machine like VirtualBox.
+We highly recommend using a distribution of Linux or at least a UNIX-based system when working with the website. This way installation is (somewhat) easy and all the gem versions match the overall development environment of the website. If you have a computer running windows it's either recommended to dual boot (preferred) or run Linux on a virtual machine like VirtualBox.
 
 **These instructions assume you're running Linux and that you have Git installed.**
 
@@ -60,6 +60,19 @@ sudo apt-get install redis-server
 On Arch, you just run
 ```
 sudo pacman -S redis
+```
+
+## Setting up Git
+You need to configure Git if you have not used it before. Run
+```
+git config --global user.name "Firstname Lastname"
+git config --global user.email name@domain.com
+```
+using the same email as on GitHub.
+
+You are recommended to run the following command to simplify pushes to git.
+```
+git config --global push.default current
 ```
 
 ## Installing this environment
