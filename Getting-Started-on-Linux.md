@@ -97,12 +97,13 @@ Before you can continue, Rails wants you to generate a "Secret key base". Run
 echo "SECRET_KEY_BASE=$(rails secret)" >> .env
 ```
 
-You are now ready to configure the database. Run the following commands:
+You are now ready to load the database structure into Postgres, and populate it with some example data. Run the following commands:
 ```
-rails db:create && rails db:seed && rails db:migrate && rails db:populate_test
+rails db:create && rails db:migrate && rails db:seed && rails db:populate_test
 ```
 ## Running the server
 To run the server and all the required services simply run the command:
 ```
 foreman s
 ```
+After a few seconds, you should be able to access the server at http://localhost:3000.
