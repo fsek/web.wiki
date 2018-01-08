@@ -42,15 +42,9 @@ sudo pacman -S postgresql
 
 To use Postgres with Rails you need to create a user:
 ```
-sudo -u postgres createuser <username> -s
-
-# Set a password for your user which you will configure Rails with:
-sudo -u postgres psql
-postgres=# \password <username>
-
-# Exiting out of Postgres terminal:
-postgres=# \q
+sudo -u postgres createuser <username> -sP
 ```
+Postgres will then ask you to set a password for the new user.
 
 ### Installing Redis
 Redis can usually be installed with your distribution´s package manager. It's often called either *redis-server* or just *redis*. On Ubuntu just run this command:
