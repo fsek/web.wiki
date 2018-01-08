@@ -6,6 +6,6 @@ Our system uses these four major components:
 * PostgreSQL
 * Redis
 
-Installing these on Linux is described [here](https://github.com/fsek/web/wiki/Getting-the-environment-up-and-running-on-Linux) and on other OS [here](https://github.com/fsek/web/wiki/Getting-started-on-other-OS-than-Linux).
+Installing these on Linux is described [here](https://github.com/fsek/web/wiki/Getting-started-on-linux) and on other OS [here](https://github.com/fsek/web/wiki/Getting-started-on-other-OS-than-Linux).
 
 If you need help with common tasks, check out [this](https://github.com/fsek/web/wiki/saker-spindelmän-gör) page
