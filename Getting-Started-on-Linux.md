@@ -27,7 +27,13 @@ rbenv global 2.3.0
 After this, you should restart your terminal emulator.
 
 ### Installing Postgres
-To install Postgres on Ubuntu, run these commands:
+To install Postgres on a **recent** version of Ubuntu, it should be enough to run:
+
+```
+sudo apt-get install postgresql postgresql-contrib libpq-dev
+```
+
+If you are using the LTS (Long Term Support) version, you need to run the following commands instead:
  ```
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
 wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -
