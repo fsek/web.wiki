@@ -2,7 +2,7 @@
 
 
 ## Complete workflow
-These steps describe going from an idea, implementing it and then adding it to the live website.
+The steps below describe going from an idea, implementing it and then adding it to the live website. If you're new to Github I would recommend heading [here](https://github.com/fsek/app/wiki/Our-systems#github) for a more general description of the workflow. It's important to understand the purpose of the steps below before you learn the actual commands. 
 
 ### 1. Create a new branch: git checkout -b new-branch
 This step ensures your changes won't interfere with the main branch of the website. When on your own branch you can change stuff without worrying about accidentally affecting the website.
