@@ -5,3 +5,4 @@
 * [File Placement/Naming](https://github.com/fsek/web/wiki/File-naming-and-placing)
 * [Git Workflow aka Git Good](https://github.com/fsek/web/wiki/Git-Workflow)
 * [Common tasks](https://github.com/fsek/web/wiki/saker-spindelmän-gör)
+* [Git Reference](https://github.com/fsek/web/wiki/Git-Reference)
