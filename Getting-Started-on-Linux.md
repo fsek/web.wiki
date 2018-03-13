@@ -4,7 +4,7 @@ We highly recommend using a distribution of Linux or at least a UNIX-based syste
 
 ## Installing the prerequisites
 
-The environment requires **Ruby 2.3.0**, a recent version of **Postgres** and **Redis**.
+The environment requires **Ruby 2.5.0**, a recent version of **Postgres** and **Redis**.
 
 ### Installing Ruby
 When installing Ruby it's easiest to first install **rbenv** and **ruby-build**. Start by checking that you have the required [dependencies for your system](https://github.com/rbenv/ruby-build/wiki).
@@ -20,8 +20,8 @@ exec $SHELL
 ```
 and then install Ruby:
 ```
-rbenv install 2.3.0
-rbenv global 2.3.0
+rbenv install 2.5.0
+rbenv global 2.5.0
 ```
 
 After this, you should restart your terminal emulator.
@@ -45,7 +45,14 @@ On most other distributions, it's enough to install the `postgresql` or `postgre
 ```
 sudo pacman -S postgresql
 ```
-
+Now, to start postgres:
+```
+sudo systemctl start postgresql
+```
+We probably want to make sure postgres starts on startup, like this:
+```
+sudo systemctl enable postgesql
+```
 To use Postgres with Rails you need to create a user:
 ```
 sudo -u postgres createuser <username> -sP
