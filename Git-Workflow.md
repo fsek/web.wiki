@@ -29,4 +29,5 @@ Before adding the changes to the live website it's important to combine them wit
 ### 11. Push changes to GitHub: git push (-fu)
 If you get an error about being behind the remote branch and still know you want to push run the command with the flag **-fu**.
 ### 12. Head over to GitHub and change to your branch. Create a pull request and describe your changes to potential reviewers. Make changes after suggestions from collaborators and bots.
-### 13. When you and your collaborators feel satisfied with the changes rebase them into master.
+### 13. If you have several commits which can be logically grouped squash them with git rebase -i HEAD~x where x is the number of commits you wish to change. You are not required to change x commits, you simply have the possibility.
+### 14. When you and your collaborators feel satisfied with the changes rebase them into master.
