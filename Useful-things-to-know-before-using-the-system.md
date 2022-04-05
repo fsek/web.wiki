@@ -17,6 +17,9 @@ The client-side is mainly about user interaction. The languages you will use cli
 Every language uses frameworks to ease the development process. Our HTML-files are prefixed with .erb to allow usage of Ruby code in the files. With CSS we use SCSS to allow variables and imports. Javascript uses jQuery to simplify programming user interaction.
 
 ### Recommended learning resources and code reference
+* Video lecture
+  * [Olof holds a lecture in our web developement](https://youtu.be/5Q643W8WlYM)
+
 * HTML
   * [Tutorials](https://developer.mozilla.org/en-US/docs/Learn/HTML)
   * [Code Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
