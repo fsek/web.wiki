@@ -1,5 +1,6 @@
 ### This guide assumes you have the system installed locally. If not, head [here](https://github.com/fsek/web/wiki).
-
+## Video lecture
+A video lecture held by Fredrik Lastow about how we work with git can be found [here](https://youtu.be/lqGlUqZ5hrE)
 
 ## Complete workflow
 The steps below describe going from an idea, implementing it and then adding it to the live website. If you're new to Github I would recommend heading [here](https://github.com/fsek/app/wiki/Our-systems#github) for a more general description of the workflow. It's important to understand the purpose of the steps below before you learn the actual commands. 
