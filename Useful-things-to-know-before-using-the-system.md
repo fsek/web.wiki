@@ -18,7 +18,7 @@ Every language uses frameworks to ease the development process. Our HTML-files a
 
 ### Recommended learning resources and code reference
 * Video lecture
-  * [Olof holds a lecture in our web developement](https://youtu.be/5Q643W8WlYM)
+  * [Olof Englund holds a lecture in our web developement](https://youtu.be/5Q643W8WlYM)
 
 * HTML
   * [Tutorials](https://developer.mozilla.org/en-US/docs/Learn/HTML)
