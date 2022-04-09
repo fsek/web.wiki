@@ -68,6 +68,11 @@ On Arch, you just run
 ```
 sudo pacman -S redis
 ```
+### Installing ImageMagick
+When image files are uploaded from the client's browser to the server they are put in a temporary cache in /public/uploads/tmp. Then they can be processed, resized, watermarked and put in permanent storage in /public/uploads/{model-name} (/public/uploads/albums for instance). Original image is also saved in /public/storage. When viewing images on the website they are fetched from these permanent storage locations, not the temporary. For images to be processed, so they can later be viewed, ImageMagick must be installed:
+```
+sudo apt-get install imagemagick
+```
 
 ## Setting up Git
 You need to configure Git if you have not used it before. Run
